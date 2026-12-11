@@ -938,7 +938,7 @@
 		"inferno-plus" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/inferno-plus/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/inferno-plus/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 2.299,
+			"downloadSize" : 2.301,
 			"githubStars" : 0,
 			"descriptionURL" : "https://raw.githubusercontent.com/vcmi-mods/inferno-plus/vcmi-1.8/description.md",
 			"screenshots" : [

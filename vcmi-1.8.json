@@ -203,7 +203,7 @@
 				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.8/screenshots/screen3.png"
 			],
 			"downloadSize" : 20.125,
-			"githubStars" : 1
+			"githubStars" : 2
 		},
 		"cetatea-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/cetatea/mod.json",
@@ -748,7 +748,7 @@
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/cradle-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 30.685,
-			"githubStars" : 3,
+			"githubStars" : 4,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen1.png",
 				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen2.png",
@@ -805,7 +805,7 @@
 		"aom-atlantean" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-atlantean/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 152.707,
+			"downloadSize" : 153.713,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/01-atlantis-loading.png"
@@ -815,7 +815,7 @@
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/summit-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 20.062,
-			"githubStars" : 2,
+			"githubStars" : 3,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot1.png",
 				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot2.png"
@@ -830,7 +830,7 @@
 		"aom-norse" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-norse/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 193.514,
+			"downloadSize" : 194.529,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/01-norse-loading.png"
@@ -839,7 +839,7 @@
 		"aom-aztec" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-aztec/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 145.788,
+			"downloadSize" : 146.886,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/01-aztec-loading.png"
@@ -848,7 +848,7 @@
 		"aom-greek" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-greek/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 204.521,
+			"downloadSize" : 206.025,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/01-greek-loading.png"
@@ -857,7 +857,7 @@
 		"aom-egyptian" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 168.493,
+			"downloadSize" : 169.679,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01-egypt-loading.png"
@@ -866,7 +866,7 @@
 		"aom-shenzhou" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-shenzhou/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 581.449,
+			"downloadSize" : 583.104,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/01-shenzhou-loading.png"

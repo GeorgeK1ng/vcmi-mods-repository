@@ -805,10 +805,11 @@
 		"aom-atlantean" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-atlantean/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 78.878,
+			"downloadSize" : 79.47,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/01b-town.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/02-creatures-low.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/03-creatures-high.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/04-siege.png",
@@ -819,11 +820,12 @@
 		"summit-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/summit-town/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 22.178,
+			"downloadSize" : 27.735,
 			"githubStars" : 3,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot2.png"
+				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot3.png"
 			]
 		},
 		"no-more-upg-prefixes_HoMM3" : {
@@ -835,10 +837,11 @@
 		"aom-norse" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-norse/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 91.844,
+			"downloadSize" : 92.831,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/01b-town.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/02-creatures-low.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/03-creatures-high.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/04-siege.png",
@@ -849,10 +852,11 @@
 		"aom-aztec" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-aztec/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 73.285,
+			"downloadSize" : 74.061,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/01b-town.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/02-creatures-low.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/03-creatures-high.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/04-siege.png",
@@ -863,10 +867,11 @@
 		"aom-greek" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-greek/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 107.674,
+			"downloadSize" : 108.513,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/01b-town.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/02-creatures-low.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/03-creatures-high.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/04-siege.png",
@@ -877,10 +882,11 @@
 		"aom-egyptian" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 85.741,
+			"downloadSize" : 86.56,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01b-town.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/02-creatures-low.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/03-creatures-high.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/04-siege.png",
@@ -891,14 +897,18 @@
 		"aom-shenzhou" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-shenzhou/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 399.915,
+			"downloadSize" : 402.844,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/01b-town.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/02-creatures-low.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/03-creatures-high.png",
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/04-siege.png",
-				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/05-map.png"
+				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/05-map.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/06-fuxi-trigram-altar.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/07-nuwa-star-boards.png",
+				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/08-shennong-herbs.png"
 			],
 			"descriptionURL" : "https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/description.md"
 		}

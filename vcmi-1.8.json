@@ -805,7 +805,7 @@
 		"aom-atlantean" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-atlantean/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 79.47,
+			"downloadSize" : 79.471,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/01-town.png",
@@ -837,7 +837,7 @@
 		"aom-norse" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-norse/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 92.831,
+			"downloadSize" : 92.832,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/01-town.png",
@@ -867,7 +867,7 @@
 		"aom-greek" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-greek/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 108.513,
+			"downloadSize" : 108.515,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/01-town.png",
@@ -882,7 +882,7 @@
 		"aom-egyptian" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 86.56,
+			"downloadSize" : 86.562,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01-town.png",
@@ -897,7 +897,7 @@
 		"aom-shenzhou" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-shenzhou/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 402.844,
+			"downloadSize" : 402.846,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/01-town.png",
